@@ -38,6 +38,7 @@
 
   --vetro-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --vetro-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --vetro-font-display: Georgia, "Times New Roman", serif;
   --vetro-text-small: .875rem;
   --vetro-text-body: 1rem;
   --vetro-text-section: 1.125rem;

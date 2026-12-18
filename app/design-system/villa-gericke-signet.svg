@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560">
+<rect width="560" height="560" fill="#f5f0e6"></rect>
+<defs><clipPath id="sig_disc"><circle cx="280.00" cy="280.00" r="272.00"></circle></clipPath></defs>
+<circle cx="280.00" cy="280.00" r="272.00" fill="#2a3038" stroke="none"></circle>
+<g clip-path="url(#sig_disc)">
+<path d="M8.00,164.00 L213.01,164.00" fill="none" stroke="#f5f0e6" stroke-width="8.40" stroke-linecap="butt"></path>
+<path d="M346.99,164.00 L552.00,164.00" fill="none" stroke="#f5f0e6" stroke-width="8.40" stroke-linecap="butt"></path>
+<path d="M122.50,164.00 L143.50,164.00 L143.50,100.00 L122.50,100.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M117.50,100.00 L148.50,100.00 L148.50,87.00 L117.50,87.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M121.50,155.00 L144.50,135.05" fill="none" stroke="#2a3038" stroke-width="4.32" stroke-linecap="butt"></path>
+<path d="M121.50,134.00 L144.50,114.05" fill="none" stroke="#2a3038" stroke-width="4.32" stroke-linecap="butt"></path>
+<path d="M158.50,164.00 L179.50,164.00 L179.50,116.00 L158.50,116.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M153.50,116.00 L184.50,116.00 L184.50,103.00 L153.50,103.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M157.50,155.00 L180.50,135.05" fill="none" stroke="#2a3038" stroke-width="4.32" stroke-linecap="butt"></path>
+<path d="M194.50,164.00 L215.50,164.00 L215.50,107.00 L194.50,107.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M189.50,107.00 L220.50,107.00 L220.50,94.00 L189.50,94.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M193.50,155.00 L216.50,135.05" fill="none" stroke="#2a3038" stroke-width="4.32" stroke-linecap="butt"></path>
+<path d="M193.50,134.00 L216.50,114.05" fill="none" stroke="#2a3038" stroke-width="4.32" stroke-linecap="butt"></path>
+<path d="M127.00,712.00 L127.00,397.00" fill="none" stroke="#f5f0e6" stroke-width="10.50" stroke-linecap="butt"></path>
+<path d="M440.00,712.00 L440.00,397.00" fill="none" stroke="#f5f0e6" stroke-width="10.50" stroke-linecap="butt"></path>
+<path d="M143.00,542.00 L208.00,430.00" fill="none" stroke="#f5f0e6" stroke-width="6.00" stroke-linecap="round"></path>
+<path d="M143.00,430.00 L208.00,542.00" fill="none" stroke="#f5f0e6" stroke-width="6.00" stroke-linecap="round"></path>
+<path d="M352.00,542.00 L424.00,430.00" fill="none" stroke="#f5f0e6" stroke-width="6.00" stroke-linecap="round"></path>
+<path d="M352.00,430.00 L424.00,542.00" fill="none" stroke="#f5f0e6" stroke-width="6.00" stroke-linecap="round"></path>
+<path d="M236.00,520.00 L324.00,520.00 L324.00,444.00 L236.00,444.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M280.00,520.00 L280.00,444.00" fill="none" stroke="#2a3038" stroke-width="4.80" stroke-linecap="butt"></path>
+<path d="M60.00,397.00 L280.00,62.00 L500.00,397.00 Z" fill="#2a3038" stroke="#f5f0e6" stroke-width="10.50" stroke-linejoin="miter" stroke-linecap="round" stroke-miterlimit="10"></path>
+<path d="M168.00,381.00 L168.00,356.00 L168.08,350.65 L168.31,345.30 L168.71,339.97 L169.26,334.65 L169.96,329.34 L170.82,324.06 L171.84,318.81 L173.01,313.59 L174.33,308.40 L175.81,303.26 L177.43,298.16 L179.21,293.11 L181.13,288.12 L183.20,283.19 L185.41,278.31 L187.77,273.51 L190.26,268.78 L192.90,264.12 L195.66,259.54 L198.57,255.04 L201.60,250.64 L204.76,246.32 L208.05,242.10 L211.46,237.97 L214.99,233.95 L218.63,230.04 L222.39,226.23 L226.26,222.53 L230.24,218.95 L234.32,215.49 L238.50,212.15 L242.78,208.94 L247.15,205.85 L251.60,202.89 L256.15,200.06 L260.77,197.37 L265.47,194.82 L270.25,192.40 L275.09,190.13 L280.00,188.00 L284.91,190.13 L289.75,192.40 L294.53,194.82 L299.23,197.37 L303.85,200.06 L308.40,202.89 L312.85,205.85 L317.22,208.94 L321.50,212.15 L325.68,215.49 L329.76,218.95 L333.74,222.53 L337.61,226.23 L341.37,230.04 L345.01,233.95 L348.54,237.97 L351.95,242.10 L355.24,246.32 L358.40,250.64 L361.43,255.04 L364.34,259.54 L367.10,264.12 L369.74,268.78 L372.23,273.51 L374.59,278.31 L376.80,283.19 L378.87,288.12 L380.79,293.11 L382.57,298.16 L384.19,303.26 L385.67,308.40 L386.99,313.59 L388.16,318.81 L389.18,324.06 L390.04,329.34 L390.74,334.65 L391.29,339.97 L391.69,345.30 L391.92,350.65 L392.00,356.00 L392.00,381.00" fill="none" stroke="#f5f0e6" stroke-width="8.92" stroke-linejoin="round" stroke-linecap="butt"></path>
+<path d="M168.00,381.00 L392.00,381.00" fill="none" stroke="#f5f0e6" stroke-width="8.92" stroke-linecap="butt"></path>
+<path d="M245.00,318.00 L315.00,318.00 L315.00,246.00 L245.00,246.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M280.00,318.00 L280.00,246.00" fill="none" stroke="#2a3038" stroke-width="4.80" stroke-linecap="butt"></path>
+<path d="M228.00,348.00 L332.00,348.00 L332.00,331.00 L228.00,331.00 Z" fill="#f5f0e6" stroke="none"></path>
+<path d="M236.15,144.00 L323.85,144.00" fill="none" stroke="#f5f0e6" stroke-width="6.00" stroke-linecap="butt"></path>
+<path d="M280.00,144.00 L280.00,76.00" fill="none" stroke="#f5f0e6" stroke-width="6.00" stroke-linecap="butt"></path>
+<path d="M280.00,62.00 L280.00,24.00" fill="none" stroke="#f5f0e6" stroke-width="6.00" stroke-linecap="round"></path>
+<circle cx="280.00" cy="41.10" r="6.00" fill="#f5f0e6" stroke="none"></circle>
+</g>
+</svg>
