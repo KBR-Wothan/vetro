@@ -4,36 +4,37 @@
  * Blue and ice are sampled/normalized from the icon; UI neutrals are derived.
  */
 :root {
-  --vetro-blue-950: #00115b;
-  --vetro-blue-700: #123bb5;
-  --vetro-blue-600: #0450ef;
-  --vetro-blue-400: #1674fb;
-  --vetro-ice-100: #e1ebfd;
-  --vetro-white: #f5f8ff;
+  /* Villa Gericke — Nocturne Gold. Names kept from the Vetro palette; values re-sampled from the signet (slate/creme) and the gold accent. */
+  --vetro-blue-950: #15120a;
+  --vetro-blue-700: #c8a25a;
+  --vetro-blue-600: #d8b56e;
+  --vetro-blue-400: #e4c988;
+  --vetro-ice-100: #efe9dd;
+  --vetro-white: #efe9dd;
 
-  --vetro-bg: #080f23;
-  --vetro-surface: #101c35;
-  --vetro-surface-raised: #192943;
+  --vetro-bg: #0a0a0c;
+  --vetro-surface: #15151a;
+  --vetro-surface-raised: #1f1f25;
   --vetro-text: var(--vetro-white);
-  --vetro-text-muted: #aab8d1;
-  --vetro-border: #344360;
-  --vetro-control-border: #7183a2;
-  --vetro-warning: #e2b867;
-  --vetro-on-warning: #101c35;
+  --vetro-text-muted: #b7ae9c;
+  --vetro-border: #2a2a31;
+  --vetro-control-border: #4a4636;
+  --vetro-warning: #c8a25a;
+  --vetro-on-warning: #15120a;
   --vetro-action: var(--vetro-blue-700);
-  --vetro-action-hover: #0e3095;
-  --vetro-on-action: var(--vetro-white);
-  --vetro-link: #8fbaff;
-  --vetro-focus: #8fbaff;
+  --vetro-action-hover: #d8b56e;
+  --vetro-on-action: #15120a;
+  --vetro-link: #d8b56e;
+  --vetro-focus: #d8b56e;
 
   /* Brand fields only: keep everyday UI surfaces solid. */
-  --vetro-gradient-brand: radial-gradient(ellipse at 24% 72%, #1674fb 0%, transparent 52%), radial-gradient(ellipse at 78% 22%, #0450ef 0%, transparent 54%), linear-gradient(135deg, #00115b, #123bb5 52%, #00115b);
-  --vetro-gradient-blue: linear-gradient(135deg, #00115b 0%, #123bb5 48%, #1674fb 100%);
-  --vetro-gradient-glass: linear-gradient(145deg, rgba(245, 248, 255, .16), rgba(225, 235, 253, .04) 55%, rgba(245, 248, 255, .10));
-  --vetro-glass-fill: rgba(16, 28, 53, .88);
-  --vetro-glass-edge: rgba(225, 235, 253, .22);
+  --vetro-gradient-brand: radial-gradient(ellipse at 24% 72%, #c8a25a 0%, transparent 52%), radial-gradient(ellipse at 78% 22%, #8a6d2f 0%, transparent 54%), linear-gradient(135deg, #0a0a0c, #1f1a0e 52%, #0a0a0c);
+  --vetro-gradient-blue: linear-gradient(135deg, #0a0a0c 0%, #1f1a0e 48%, #c8a25a 100%);
+  --vetro-gradient-glass: linear-gradient(145deg, rgba(239, 233, 221, .16), rgba(239, 233, 221, .04) 55%, rgba(239, 233, 221, .10));
+  --vetro-glass-fill: rgba(21, 21, 26, .88);
+  --vetro-glass-edge: rgba(239, 233, 221, .22);
   --vetro-glass-blur: 16px;
-  --vetro-shadow: 0 12px 32px rgba(0, 8, 35, .24);
+  --vetro-shadow: 0 12px 32px rgba(0, 0, 0, .4);
 
   --vetro-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --vetro-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
@@ -70,15 +71,15 @@
   --vetro-bg: var(--vetro-white);
   --vetro-surface: #ffffff;
   --vetro-surface-raised: var(--vetro-ice-100);
-  --vetro-text: #101c35;
-  --vetro-text-muted: #52617a;
-  --vetro-border: #bcc9de;
-  --vetro-control-border: #657898;
-  --vetro-link: var(--vetro-blue-700);
-  --vetro-focus: var(--vetro-blue-600);
-  --vetro-glass-fill: rgba(245, 248, 255, .92);
-  --vetro-glass-edge: rgba(18, 59, 181, .18);
-  --vetro-shadow: 0 12px 32px rgba(0, 17, 91, .10);
+  --vetro-text: #2a3038;
+  --vetro-text-muted: #5a5346;
+  --vetro-border: #d8d0c0;
+  --vetro-control-border: #9a8f78;
+  --vetro-link: #8a6d2f;
+  --vetro-focus: #8a6d2f;
+  --vetro-glass-fill: rgba(245, 240, 230, .92);
+  --vetro-glass-edge: rgba(138, 109, 47, .18);
+  --vetro-shadow: 0 12px 32px rgba(0, 0, 0, .12);
 }
 
 
