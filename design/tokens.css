@@ -1,7 +1,7 @@
 /* Vetro — minimal design tokens.
  * Import once; use semantic tokens in components.
  * Default: dark. Set data-vetro-theme="light" on a container for light mode.
- * Blue and ice are sampled/normalized from the icon; UI neutrals are derived.
+ * Gold and creme are sampled/normalized from the signet; UI neutrals are derived.
  */
 :root {
   --vetro-blue-950: #00115b;
@@ -98,7 +98,7 @@
 
   /* The panel: the osd 123's material. pill_bg (white PNG 96, slice 48) tinted slate at 90% + pill_rim (white PNG 100, slice 50) white at 22%,
    * 2 px outside. One pair of pictures gives every radius through border_scale (radius / 48, (radius + 2) / 50). Surface.cs Panel, Design.cs */
-  --vetro-tv-panel: #243448;             /* Fumé slate. Theme.Slate, Design.ShellColor */
+  --vetro-tv-panel: #2a3038;             /* Nocturne slate. Theme.Slate, Design.ShellColor */
   --vetro-tv-panel-alpha: .90;           /* 229. Theme.SheetAlpha, Design.VolumeAlpha */
   --vetro-tv-panel-rim-w: 2px;           /* Design.ShellBorderW */
   --vetro-tv-panel-rim-alpha: .22;       /* 56. Theme.RimAlpha, Design.ShellBorderAlpha */
@@ -107,13 +107,13 @@
   --vetro-tv-shadow: none;               /* no drop shadow in the OSD (shadow.png retired: -1 object a panel) */
 
   /* The focus: ONE ice capsule (pill_cap.png, 72, slice 36, tinted) with its text in slate. The dock icons keep their ring + glow. */
-  --vetro-tv-focus-fill: #e4f2ff;        /* Theme.Ice, Design.RingColor */
+  --vetro-tv-focus-fill: #c8a25a;        /* Gold. Theme.Ice, Design.RingColor */
   --vetro-tv-focus-alpha: .96;           /* 245. Theme.FocusAlpha, Design.FocusFillAlpha */
-  --vetro-tv-focus-ink: #243448;         /* the text on the focus: slate, opaque */
+  --vetro-tv-focus-ink: #2a3038;         /* the text on the focus: slate, opaque */
   --vetro-tv-key-rest: .14;              /* 36: a resting key of the Channel pad, a white capsule. Theme.KeyAlpha */
 
   /* RETIRED from the OSD (kept for tv-system.html / tv-screens.js, the 2026-11-08 comparison): the old sheet = dock_bg.png + shadow.png. */
-  --vetro-tv-sheet: #243448;
+  --vetro-tv-sheet: #2a3038;
   --vetro-tv-sheet-alpha: 1;
   --vetro-tv-sheet-radius: 16px;
   --vetro-tv-sheet-border-w: 2px;
@@ -150,8 +150,8 @@
   --vetro-tv-progress: .92;              /* retired: the white fill of the old Banner */
   --vetro-tv-hairline: .157;             /* 40  rule under the EPG's time axis */
   --vetro-tv-ring-w: 2px;                /* Design.RingW: the dock icons' ring */
-  --vetro-tv-ring-color: #e4f2ff;
-  --vetro-tv-light: #a5d8ff;             /* Luce: only progress, the volume level, the EPG's now line */
+  --vetro-tv-ring-color: #c8a25a;
+  --vetro-tv-light: #d8b56e;             /* Gold: only progress, the volume level, the EPG's now line */
   --vetro-tv-now-alpha: .30;             /* the EPG's now line through the rows (the mark on the axis is opaque) */
   --vetro-tv-volume-alpha: .90;          /* = panel alpha */
   --vetro-tv-guide-alpha: .95;           /* retired: the EPG is on the veil (.94) */

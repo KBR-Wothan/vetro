@@ -45,6 +45,12 @@ const ALLOW = [
   // id, file, text, reason
   ['spacing', 'app/index.html', 'letter-spacing:.2em', 'the six PIN digits, read from the sofa'],
   ['spacing', 'app/service/auth.js', 'letter-spacing:8px', 'pairing-code input'],
+  // Villa-Gericke brand logotype in the dashboard header: a mark, not sentence copy, so the eyebrow/caps rules do not apply.
+  ['spacing', 'app/service/dashboard.js', 'letter-spacing:.06em', 'Villa Gericke wordmark tracking (brand logotype)'],
+  ['spacing', 'app/service/dashboard.js', 'letter-spacing:.24em', 'POTSDAM · 1892 place-line tracking (brand logotype eyebrow)'],
+  ['caps', 'app/service/dashboard.js', 'VILLA  in  VILLA GERICKE', 'brand wordmark (logotype, not sentence copy)'],
+  ['caps', 'app/service/dashboard.js', 'GERICKE  in  VILLA GERICKE', 'brand wordmark (logotype, not sentence copy)'],
+  ['caps', 'app/service/dashboard.js', 'POTSDAM  in  POTSDAM', 'brand place-line (logotype, not sentence copy)'],
 ];
 const ACRONYMS = new Set(('TV OK PIN CPU RSS PID RAM ROM USB HDMI MQTT PNG DNS SDB LAN TLS PEM MAC DHCP ACR EPG HTTP HTTPS JSON API IP ' +
   'MB KB GB TB MiB KiB GiB ID IDs UI OSD AI CH VOL HD UHD SD DVB EU UK US AV ARC eARC BT CEC IR UDP TCP SSH URL PC QR SVT ' +

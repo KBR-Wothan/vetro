@@ -7,8 +7,8 @@ namespace Tuner.Ui
 {
     /// <summary>
     /// The look of the tuner. It borrows the dock's (dock/designer/chosen.json, dock/src/Core/Design.cs): a dark slate sheet
-    /// (Fumé #243448, opaque) with a thin white border, soft drop shadow, 16 px corners, white text, an ice-white ring for the selection
-    /// and a light blue (#A5D8FF) only for progress and indicators.
+    /// (Slate #2A3038, opaque) with a thin white border, soft drop shadow, 16 px corners, white text, a gold ring for the selection
+    /// and gold (#D8B56E) only for progress and indicators.
     /// The two sheet pictures are the dock's own (dock_bg.png, shadow.png); solid.png and ring.png are plain white rounded
     /// rectangles (64 px, radius 12) that are tinted and stretched as 9-slice; bar.png is the 6 px progress bar (tools/make-bar.py).
     /// That sheet (<see cref="Surface.Card"/>) is no longer drawn by any view. The Banner, Info and the guide stand on the veil (veil_corner.png),
@@ -23,8 +23,8 @@ namespace Tuner.Ui
         /// <summary>Text colours are premultiplied white: alpha 255 for the main text, ~70% for the secondary one.</summary>
         public const int TextMain = 255, TextMuted = 178;
 
-        /// <summary>The focus capsule (ice).</summary>
-        public const int Ice = 0xE4F2FF;
+        /// <summary>The focus capsule (gold, matches Design.RingColor).</summary>
+        public const int Ice = 0xC8A25A;
 
         // ---- the veil and the refined material (design/challenge/opus6) ----
 
@@ -38,8 +38,8 @@ namespace Tuner.Ui
         /// <summary>The halo under every text of the Banner and Info: the EVAS soft shadow in black at this opacity (it fades with the text).</summary>
         public const int HaloAlpha = 140;
 
-        /// <summary>The slate of the sheets (Fumé #243448): the body of the panels at 90%, and the ink of a text on the ice focus capsule.</summary>
-        public const int Slate = 0x243448, SheetAlpha = 229, RimAlpha = 56, KeyAlpha = 36, FocusAlpha = 245;
+        /// <summary>The slate of the sheets (Slate #2A3038): the body of the panels at 90%, and the ink of a text on the gold focus capsule.</summary>
+        public const int Slate = 0x2A3038, SheetAlpha = 229, RimAlpha = 56, KeyAlpha = 36, FocusAlpha = 245;
 
         /// <summary>Text placement with the metrics Evas really uses on the TV: see Core/TextMetrics.cs.</summary>
         public const int HaloPad = TextMetrics.HaloPad;

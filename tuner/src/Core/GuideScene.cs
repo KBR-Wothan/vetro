@@ -46,10 +46,10 @@ namespace Tuner.Core
         public const int KeyH = 34, FootSize = 24, KeyAlpha = 217;                       // key height; footer text size; 85% white
         private const int InnerGap = 8, PairGap = 2, GroupGap = 44;                     // key to word, key to key, word to the next group
 
-        /// <summary>White text at 100 / 90 / 76 / 70 / 64 %; the slate ink of a text on the ice focus; the light blue of "now".</summary>
-        public const int Main = 255, CellText = 230, Muted = 194, Desc = 179, Faint = 163, Slate = 0x243448, Light = 0xA5D8FF;
+        /// <summary>White text at 100 / 90 / 76 / 70 / 64 %; the slate ink of a text on the gold focus; the gold of "now".</summary>
+        public const int Main = 255, CellText = 230, Muted = 194, Desc = 179, Faint = 163, Slate = 0x2A3038, Light = 0xD8B56E;
 
-        /// <summary>Cells: rest .09, on air .16, loading .05, no information .035 (with the hatch); the focus is ice at .96. Lines: the axis .157, "now" .30.</summary>
+        /// <summary>Cells: rest .09, on air .16, loading .05, no information .035 (with the hatch); the focus is gold at .96. Lines: the axis .157, "now" .30.</summary>
         public const int CellRest = 23, CellOnAir = 41, CellLoading = 13, CellNone = 9, FocusAlpha = 245, AxisAlpha = 40, NowAlpha = 77;
 
         /// <summary>
