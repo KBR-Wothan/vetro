@@ -1,7 +1,7 @@
 /* Vetro — minimal design tokens.
  * Import once; use semantic tokens in components.
  * Default: dark. Set data-vetro-theme="light" on a container for light mode.
- * Blue and ice are sampled/normalized from the icon; UI neutrals are derived.
+ * Gold and creme are sampled/normalized from the signet; UI neutrals are derived.
  */
 :root {
   --vetro-blue-950: #00115b;

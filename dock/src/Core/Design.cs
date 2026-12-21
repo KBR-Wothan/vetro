@@ -20,9 +20,9 @@ namespace Launcher.Core
         /// <summary>Nine-slice border of pill_bg.png (96 x 96) and of pill_rim.png (100 x 100): half their side, so border_scale = radius / border.</summary>
         public const int SheetSlice = 48;
         public const int RimSlice = 50;
-        /// <summary>Nine-slice border of pill_cap.png (72 x 72), the ice capsule that marks the focus in the 123 pad and the Task manager.</summary>
+        /// <summary>Nine-slice border of pill_cap.png (72 x 72), the gold capsule that marks the focus in the 123 pad and the Task manager.</summary>
         public const int CapSlice = 36;
-        /// <summary>Opacity of the ice focus capsule (<see cref="RingColor"/>).</summary>
+        /// <summary>Opacity of the gold focus capsule (<see cref="RingColor"/>).</summary>
         public const float FocusFillAlpha = 0.96f;
         public const int ShellRadius = 16;
         public const int ShellColor = 0x2A3038;
@@ -52,12 +52,12 @@ namespace Launcher.Core
         public const int RingW = 2;
         /// <summary>The focus mark: a gold ring, clearly apart from the slate sheet and from the icons' own rim.</summary>
         public const int RingColor = 0xC8A25A;
-        /// <summary>A Control center card's scroll bar: the track in the rim's white, the thumb in the capsule's ice (half as bright on a card without the focus).</summary>
+        /// <summary>A Control center card's scroll bar: the track in the rim's white, the thumb in the capsule's gold (half as bright on a card without the focus).</summary>
         public const float ScrollTrackAlpha = 0.14f, ScrollThumbAlpha = 0.6f;
         /// <summary>The selected icon rises by this many pixels.</summary>
         public const int Lift = 4;
 
-        // ---- Chips and light (the Fumé material: dark smoked sheet, ice focus, blue light only for progress and indicators) ----
+        // ---- Chips and light (the slate material: dark slate sheet, gold focus, gold light only for progress and indicators) ----
         /// <summary>Gold used only for progress and indicators (the level of the volume pill, a switch that is on).</summary>
         public const int LightColor = 0xD8B56E;
         /// <summary>Opacity of the volume pill's body: a little of the picture shows through.</summary>
