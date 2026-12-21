@@ -234,7 +234,7 @@
     els.badges = [];
     if (P.marked) P.marked.forEach(function (on, i) {
       if (!on) return;
-      var bd = Tv.mk(C, 'tint', 0, 0, 32, 32, { 'border-radius': '50%', 'background': '#243448' });
+      var bd = Tv.mk(C, 'tint', 0, 0, 32, 32, { 'border-radius': '50%', 'background': '#2a3038' });
       Tv.mk(bd, 'tint', 5, 5, 22, 22, { 'background': '#fff', '-webkit-mask-box-image': 'url(assets/dock/out_check.png) 0 / 0 stretch' });
       els.badges[i] = bd;
     });
@@ -405,7 +405,7 @@
     return s < 0 ? 0 : s > max ? max : s;
   }
   function glyph(L, name, x, y, size, ink) {
-    Tv.mk(L, 'keyimg', x, y, size, size, { 'background': ink ? '#243448' : '#fff', '-webkit-mask-box-image': 'url(assets/dock/' + name + '.png)', 'opacity': ink ? '1' : '.85' });
+    Tv.mk(L, 'keyimg', x, y, size, size, { 'background': ink ? '#2a3038' : '#fff', '-webkit-mask-box-image': 'url(assets/dock/' + name + '.png)', 'opacity': ink ? '1' : '.85' });
   }
   function footer(L, groups, cx, fy, focused) {
     var parts = [], x = 0;
